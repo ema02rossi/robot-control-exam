@@ -1,0 +1,24 @@
+# MATLAB / Simulink generated files, autosaves and backups
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.bak
+*.original
+*.slx.r2021b
+*.slx.err
+
+# Unpacked copies of .slx/.slxc archives
+/tavola 1/untitled/
+/tavola 1/untitled (2)/
+/tavola 1/untitled (3)/
+/tavola 2/tavola1/
+/tavola 2/tavola1 (2)/
+
+# Duplicate folder and archives of folders already in the repo
+/tavola 2/tavola 1 - parte 2/
+*.zip
+
+# Third-party libraries (GPL): clone them separately, see README
+/tavola 3/Stima RAS/Lyapunov_Basic_RAS_Estimate/sedumi/
+/tavola 3/Stima RAS/Lyapunov_Basic_RAS_Estimate/SOSTOOLS/
