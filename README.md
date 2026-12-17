@@ -209,13 +209,8 @@ system by uncommenting one `ff = @...` line.
 - **Run order in `tavola 1/`.** `inizializzazione.m` uses `Ta` (from `DH_table.m`), and
   `DH_table.m` uses the lengths defined in `inizializzazione.m`. Follow the order in the
   Tavola 1 setup above.
-- **Absolute paths.** `animation_makefile.m` points to a non-existent absolute path
-  (`.../controllo dei robot/tavola1/unicile_animation_tavola1.m`). `salva_matrice_C.m` writes
-  to `~/Desktop/controllo dei robot/tavola 3`.
 - **Hard-coded rod length.** `compare_animations.m` sets `l0 = 1` for the rod length. The value
   in `init_param.m` is 0.5.
-- **Broken lines at the end of `Raggiungibilita.m`.** The last lines (`L3`, `L4`) use undefined
-  variables (`f`) and will error. The earlier sections run correctly.
 - **Duplicates.** `nuvola_unicilo.mat` is a near-duplicate of `nuvola_uniciclo.mat`.
   `seno_caridnale.m` duplicates `seno_cardinale.m`.
 - **Empty file.** `calcolo_regressore_Y.m` is empty. The regressor computation is commented out
